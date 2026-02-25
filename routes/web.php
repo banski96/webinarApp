@@ -4,6 +4,7 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\WebinarController;
 
 Route::get('/', function () {
-    return view('welcome');
+    return redirect()->route('webinars.index');
 });
+
 Route::resource('webinars', WebinarController::class);
